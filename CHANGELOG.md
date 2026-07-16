@@ -10,3 +10,4 @@ The project intends to follow Keep a Changelog and Semantic Versioning once impl
 
 - Established the SignalForge project foundation.
 - Added a documented changelog workflow and pull-request quality gate.
+- Added Just recipes for repository status and policy checks.

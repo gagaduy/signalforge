@@ -57,6 +57,18 @@ The current milestone establishes project direction, contribution rules, data-ri
 - [Development workflow](docs/development/README.md)
 - [Showcase plan](docs/showcase/README.md)
 
+## Repository Tasks
+
+SignalForge uses [Just](https://just.systems/) for small, reviewable repository tasks. After installing Just, use:
+
+```bash
+just           # list available tasks
+just status    # inspect branch, working tree, and recent history
+just check     # check whitespace, environment tracking, and changelog structure
+```
+
+These tasks validate the repository foundation only; they do not build or run a product.
+
 ## Contributing
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [branching workflow](docs/development/BRANCHING.md) before contributing. Do not commit secrets, customer data, unauthorized media, or unsupported claims.
