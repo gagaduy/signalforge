@@ -59,7 +59,35 @@ The current milestone establishes project direction, contribution rules, data-ri
 
 ## Repository Tasks
 
-SignalForge uses [Just](https://just.systems/) for small, reviewable repository tasks. After installing Just, use:
+SignalForge uses [Just](https://just.systems/) for small, reviewable repository tasks. The current recipes have been verified with Just 1.56.0.
+
+### Install Just
+
+Choose the command for your platform:
+
+```bash
+# Ubuntu 24.04, Debian 13, and compatible distributions
+sudo apt update
+sudo apt install just
+
+# macOS with Homebrew
+brew install just
+
+# Windows with WinGet
+winget install --id Casey.Just --exact
+```
+
+The current recipes use Bash. On Windows, install Git for Windows and ensure its `sh` executable is available in `PATH`.
+
+Verify the installation:
+
+```bash
+just --version
+```
+
+For other supported installation methods, see the [official Just installation guide](https://just.systems/man/en/installation.html).
+
+### Available Tasks
 
 ```bash
 just           # list available tasks

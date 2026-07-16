@@ -2,7 +2,7 @@
 
 Start from `develop` or an approved work branch. Use focused Conventional Commits and describe the purpose, changes, and verification in every pull request.
 
-Run `just check` before committing when Just is available. If it is unavailable, run the equivalent Git, environment-ignore, and changelog checks manually and report that limitation.
+Install Just using the instructions in `README.md`, then run `just check` before committing. Report any check that cannot run instead of silently skipping it.
 
 - Never commit secrets, customer data, unauthorized media, or unsupported claims.
 - License-check every dependency.
