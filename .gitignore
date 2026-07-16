@@ -7,6 +7,10 @@
 !.env.example
 !.env.demo.example
 
+# Local agent guidance; never commit or push these files.
+.agents/
+AGENTS.md
+
 node_modules/
 .next/
 dist/
