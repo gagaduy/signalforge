@@ -1,0 +1,11 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The project intends to follow Keep a Changelog and Semantic Versioning once implementation begins.
+
+## [Unreleased]
+
+### Added
+
+- Established the SignalForge project foundation.

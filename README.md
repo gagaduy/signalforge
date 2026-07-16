@@ -1,0 +1,66 @@
+# SignalForge
+
+**Open-source Creative and Product Intelligence Platform.**
+
+SignalForge helps marketing teams and SMEs turn authorized advertising-video data, creative performance, and customer feedback into evidence-backed insights, product signals, and measurable experiment proposals.
+
+> Status: **Project foundation.** The repository is intentionally documentation-first. No application, API, worker, database, connector, or AI pipeline has been implemented yet.
+
+## Why SignalForge
+
+Campaign evidence is commonly fragmented across creative assets, metrics, comments, and product feedback. SignalForge is planned to help teams answer what is working, why it is working, what customers signal, and which experiment should be reviewed next.
+
+## Planned Flow
+
+```text
+Authorized creative and campaign data
+-> performance and feedback analysis
+-> evidence-backed diagnosis
+-> product signals
+-> experiment proposal
+-> human approval
+-> measured learning
+```
+
+## Planned Stack
+
+| Area | Planned technology |
+| --- | --- |
+| Web | TypeScript, Next.js, React |
+| API and intelligence services | Python, FastAPI |
+| Data | PostgreSQL, pgvector |
+| Background work | Celery, Valkey, FFmpeg |
+| Deployment | Docker Compose |
+
+These are architecture targets, not installed dependencies.
+
+## Repository Map
+
+| Path | Purpose |
+| --- | --- |
+| `docs/` | Product, research, architecture, data-rights, development, and showcase material |
+| `apps/` | Reserved web, API, and worker boundaries |
+| `data/` | Future legally usable and synthetic demo data only |
+| `scripts/` | Future operational automation only |
+| `tests/` | Future real verification suites only |
+
+## Project Status
+
+The current milestone establishes project direction, contribution rules, data-rights constraints, and an auditable repository foundation. It does not provide a working demo or installation command.
+
+## Documentation
+
+- [Product direction](docs/product/README.md)
+- [Architecture](docs/architecture/README.md)
+- [Research](docs/research/README.md)
+- [Data rights](docs/data/README.md)
+- [Development workflow](docs/development/README.md)
+- [Showcase plan](docs/showcase/README.md)
+
+## Contributing
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [branching workflow](docs/development/BRANCHING.md) before contributing. Do not commit secrets, customer data, unauthorized media, or unsupported claims.
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE).
